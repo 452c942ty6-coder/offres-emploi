@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:47:10.614779+00:00",
+ "updated": "2026-11-30T16:12:15.711432+00:00",
  "jobs": [
   {
    "id": "a18b00187328",
@@ -120,7 +120,7 @@
   },
   {
    "id": "01c085d6b9e5",
-   "title": "Éducateurs diplômés (M/F/D) Service TACT - Luxembourg-ville - CDI/CDD - 40h (6992)",
+   "title": "Éducateurs diplômés (M/F/D) Service TACT - Luxembourg-ville - CDD - 40h (6992)",
    "location": "",
    "url": "https://portail.croix-rouge.lu/carrieres/offres/6992",
    "source": "Croix-Rouge",
@@ -198,15 +198,6 @@
    "source": "Croix-Rouge",
    "employer": "Croix-Rouge luxembourgeoise",
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
-   "id": "8084ccacf6b3",
-   "title": "Educateur gradué / Assistant social (M/F/D) Families First - Bartreng - CDI - 40h (6626)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6626",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:25:30.738393+00:00"
   },
   {
    "id": "63b11d2aba9d",
@@ -398,13 +389,13 @@
    "first_seen": "2026-11-29T13:47:10.614779+00:00"
   },
   {
-   "id": "2ca5d4e11053",
+   "id": "58354eec722f",
    "title": "Educateur (m/f/d) - Erzieher (m/w/d) - Luxembourg",
    "employer": "Elisabeth",
    "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-3699312294158837495",
+   "url": "https://fr.jooble.org/jdp/5036535143731631096",
    "source": "Jooble",
-   "first_seen": "2026-11-26T14:28:37.723735+00:00"
+   "first_seen": "2026-11-30T16:12:15.711432+00:00"
   }
  ]
 }
