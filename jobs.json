@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-30T16:12:15.711432+00:00",
+ "updated": "2026-12-01T23:10:25.247439+00:00",
  "jobs": [
+  {
+   "id": "689eafb2ffca",
+   "title": "Educateur diplômé (M/F/D) Maison Relais - Strassen Hueflach - CDI - 20h (7020)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/7020",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-01T23:10:25.247439+00:00"
+  },
   {
    "id": "a18b00187328",
    "title": "Éducateur diplômé (M/F/D) – Crèche- Heffingen - CDD - 30h (6968)",
@@ -326,13 +335,13 @@
    "first_seen": "2026-11-17T12:41:05.623520+00:00"
   },
   {
-   "id": "a8beae67bd18",
+   "id": "39ef44accf20",
    "title": "HUT : une offre semble publiée, à consulter",
    "location": "",
    "url": "https://hut.lu/offres-demploi",
    "source": "HUT",
    "employer": "HUT",
-   "first_seen": "2026-11-27T14:21:13.773839+00:00"
+   "first_seen": "2026-12-01T23:10:25.247439+00:00"
   },
   {
    "id": "d773c180909b",
@@ -369,6 +378,15 @@
    "url": "https://fr.jooble.org/jdp/-4997028041889020134",
    "source": "Jooble",
    "first_seen": "2026-11-24T17:55:30.705235+00:00"
+  },
+  {
+   "id": "4748375e80a5",
+   "title": "Cat-Amania - Agile Manager Senior - Refonte du Référentiel Client",
+   "employer": "Cat-Amania",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/-5758273882159933067",
+   "source": "Jooble",
+   "first_seen": "2026-12-01T23:10:25.247439+00:00"
   },
   {
    "id": "34bbe1c73f15",
