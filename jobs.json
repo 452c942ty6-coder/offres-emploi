@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-01T23:10:25.247439+00:00",
+ "updated": "2026-12-03T04:19:38.741988+00:00",
  "jobs": [
+  {
+   "id": "3a0f27f06532",
+   "title": "Éducateur diplômé (M/F/D) Service Migrants & Réfugiés - équipe mobile - CDI - 24h (7076)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/7076",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-03T04:19:38.741988+00:00"
+  },
   {
    "id": "689eafb2ffca",
    "title": "Educateur diplômé (M/F/D) Maison Relais - Strassen Hueflach - CDI - 20h (7020)",
@@ -9,15 +18,6 @@
    "source": "Croix-Rouge",
    "employer": "Croix-Rouge luxembourgeoise",
    "first_seen": "2026-12-01T23:10:25.247439+00:00"
-  },
-  {
-   "id": "a18b00187328",
-   "title": "Éducateur diplômé (M/F/D) – Crèche- Heffingen - CDD - 30h (6968)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6968",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
    "id": "5557b2f28c88",
@@ -83,15 +83,6 @@
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
-   "id": "361d39214739",
-   "title": "Éducateur diplômé (M/F/D) Service Migrants & Réfugiés - Luxembourg (Kirchberg) - CDD - 40h (7011)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/7011",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
    "id": "4b91a47a0b10",
    "title": "Educateur diplômé (M/F/D) Crèche Bierdener Butzen à Burden - CDI - 35h (6976)",
    "location": "",
@@ -105,15 +96,6 @@
    "title": "Éducateur gradué (M/F/D) Centre National pour Victimes de Violences - Luxembourg - CDD - 20h (6989)",
    "location": "",
    "url": "https://portail.croix-rouge.lu/carrieres/offres/6989",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
-   "id": "2197436f8f94",
-   "title": "Éducateur diplômé (M/F/D) Service Migrants & Réfugiés - Bascharage - CDD - 40h (6993)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6993",
    "source": "Croix-Rouge",
    "employer": "Croix-Rouge luxembourgeoise",
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
@@ -159,15 +141,6 @@
    "title": "Educateur diplômé (M/F/D) Maison Relais - Koerich - CDD - 30h (6926)",
    "location": "",
    "url": "https://portail.croix-rouge.lu/carrieres/offres/6926",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
-   "id": "f0318371025a",
-   "title": "Assistant social (M/F/D) Service Adoption - CDI - 20/24h (6914)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6914",
    "source": "Croix-Rouge",
    "employer": "Croix-Rouge luxembourgeoise",
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
@@ -261,15 +234,6 @@
    "source": "Arcus",
    "employer": "Arcus asbl",
    "first_seen": "2026-11-27T14:21:13.773839+00:00"
-  },
-  {
-   "id": "9f49080072dd",
-   "title": "NEW Educateur diplômé (M/W/NB) - Wunngruppen am Osten Gréiwemaacher -",
-   "location": "",
-   "url": "https://app.skeeled.com/offer/c/6afeffe23ee2fad123cb53a7?show_description=true&language=fr",
-   "source": "Arcus",
-   "employer": "Arcus asbl",
-   "first_seen": "2026-11-28T13:36:48.792358+00:00"
   },
   {
    "id": "4816f7552582",
@@ -380,15 +344,6 @@
    "first_seen": "2026-11-24T17:55:30.705235+00:00"
   },
   {
-   "id": "4748375e80a5",
-   "title": "Cat-Amania - Agile Manager Senior - Refonte du Référentiel Client",
-   "employer": "Cat-Amania",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-5758273882159933067",
-   "source": "Jooble",
-   "first_seen": "2026-12-01T23:10:25.247439+00:00"
-  },
-  {
    "id": "34bbe1c73f15",
    "title": "Educateur gradué (m/f/d) - Sozialpädagoge (m/w/d) - Luxembourg",
    "employer": "Elisabeth",
@@ -405,6 +360,15 @@
    "url": "https://fr.jooble.org/jdp/12984737557005349",
    "source": "Jooble",
    "first_seen": "2026-11-29T13:47:10.614779+00:00"
+  },
+  {
+   "id": "0605bdda2843",
+   "title": "1 Educational support assistant (m/f/d) (Dutch and English-speaking) in the secondary cycle - (min. 20 hours/week - part-time - fixed-term contract until 02.07.2027) - Luxembourg",
+   "employer": "Ecole Européenne de Luxembourg European School Kirchberg",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/-5845035716136113291",
+   "source": "Jooble",
+   "first_seen": "2026-12-03T04:19:38.741988+00:00"
   },
   {
    "id": "58354eec722f",
