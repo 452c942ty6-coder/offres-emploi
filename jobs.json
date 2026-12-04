@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-03T04:19:38.741988+00:00",
+ "updated": "2026-12-04T05:35:00.485937+00:00",
  "jobs": [
+  {
+   "id": "5898add96bde",
+   "title": "Travailleur Désigné Senior - Expert prévention (M/F/D) Santé, Sécurité, Qualité de Vie et Conditions de Travail - CDI - 32h (6888)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/6888",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-04T05:35:00.485937+00:00"
+  },
   {
    "id": "3a0f27f06532",
    "title": "Éducateur diplômé (M/F/D) Service Migrants & Réfugiés - équipe mobile - CDI - 24h (7076)",
@@ -236,6 +245,42 @@
    "first_seen": "2026-11-27T14:21:13.773839+00:00"
   },
   {
+   "id": "803c1972459f",
+   "title": "Educateur (m/f/d) 35 hrs/sem CDD",
+   "location": "Troisvierges",
+   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-35-hrs-sem-cdd/",
+   "source": "Elisabeth",
+   "employer": "Elisabeth",
+   "first_seen": "2026-12-04T05:35:00.485937+00:00"
+  },
+  {
+   "id": "86df38bcde57",
+   "title": "Educateur (m/f/d) 40 hrs/sem CDI",
+   "location": "Moutfort",
+   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-40-hrs-sem-cdi/",
+   "source": "Elisabeth",
+   "employer": "Elisabeth",
+   "first_seen": "2026-12-04T05:35:00.485937+00:00"
+  },
+  {
+   "id": "cc8b51777a73",
+   "title": "Educateur gradué (m/f/d) 20 hrs/sem CDI",
+   "location": "Troisvierges",
+   "url": "https://www.elisabeth.lu/offres-emploi/educateur-gradue-m-f-d-20-hrs-sem-cdi/",
+   "source": "Elisabeth",
+   "employer": "Elisabeth",
+   "first_seen": "2026-12-04T05:35:00.485937+00:00"
+  },
+  {
+   "id": "1efc22e5e98b",
+   "title": "4 Educateurs (m/f/d) 10-20 hrs/sem CDD",
+   "location": "Reuler",
+   "url": "https://www.elisabeth.lu/offres-emploi/4-educateurs-m-f-d-10-20-hrs-sem-cdd/",
+   "source": "Elisabeth",
+   "employer": "Elisabeth",
+   "first_seen": "2026-12-04T05:35:00.485937+00:00"
+  },
+  {
    "id": "4816f7552582",
    "title": "Educateur – Groupe de vie (m/f/d) 20-32 hrs/sem CDI",
    "location": "Mondorf-Les-Bains",
@@ -254,10 +299,10 @@
    "first_seen": "2026-11-17T12:41:05.623520+00:00"
   },
   {
-   "id": "318639253a92",
+   "id": "1fcb80c29e15",
    "title": "Educateur (m/f/d) 20-25 hrs/sem CDI",
    "location": "Weiswampach",
-   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-20-25-hrs-sem-cdi-2/",
+   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-20-25-hrs-sem-cdi/",
    "source": "Elisabeth",
    "employer": "Elisabeth",
    "first_seen": "2026-11-17T12:41:05.623520+00:00"
@@ -281,24 +326,6 @@
    "first_seen": "2026-11-17T12:41:05.623520+00:00"
   },
   {
-   "id": "617fc61d1b6e",
-   "title": "2 Educateurs gradués (m/f/d) 25-30 hrs/sem CDI",
-   "location": "Colmar-Berg",
-   "url": "https://www.elisabeth.lu/offres-emploi/2-educateurs-gradues-m-f-d-25-30-hrs-sem-cdi/",
-   "source": "Elisabeth",
-   "employer": "Elisabeth",
-   "first_seen": "2026-11-17T12:41:05.623520+00:00"
-  },
-  {
-   "id": "1fcb80c29e15",
-   "title": "Educateur (m/f/d) 20-25 hrs/sem CDI",
-   "location": "Colmar-Berg",
-   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-20-25-hrs-sem-cdi/",
-   "source": "Elisabeth",
-   "employer": "Elisabeth",
-   "first_seen": "2026-11-17T12:41:05.623520+00:00"
-  },
-  {
    "id": "39ef44accf20",
    "title": "HUT : une offre semble publiée, à consulter",
    "location": "",
@@ -315,6 +342,15 @@
    "url": "https://fr.jooble.org/jdp/3991094775277757528",
    "source": "Jooble",
    "first_seen": "2026-11-24T17:55:30.705235+00:00"
+  },
+  {
+   "id": "27a13bd75d54",
+   "title": "Educateur gradué (m/f/x) - Luxembourg",
+   "employer": "HUT - Hëllef um Terrain",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/7866596957522298743",
+   "source": "Jooble",
+   "first_seen": "2026-12-04T05:35:00.485937+00:00"
   },
   {
    "id": "703234d456eb",
@@ -344,6 +380,15 @@
    "first_seen": "2026-11-24T17:55:30.705235+00:00"
   },
   {
+   "id": "9b2e04a9e2a9",
+   "title": "Assistant social (m/f/x) - Luxembourg",
+   "employer": "HUT - Hëllef um Terrain",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/-2024059651272097319",
+   "source": "Jooble",
+   "first_seen": "2026-12-04T05:35:00.485937+00:00"
+  },
+  {
    "id": "34bbe1c73f15",
    "title": "Educateur gradué (m/f/d) - Sozialpädagoge (m/w/d) - Luxembourg",
    "employer": "Elisabeth",
@@ -371,13 +416,13 @@
    "first_seen": "2026-12-03T04:19:38.741988+00:00"
   },
   {
-   "id": "58354eec722f",
+   "id": "2ca5d4e11053",
    "title": "Educateur (m/f/d) - Erzieher (m/w/d) - Luxembourg",
    "employer": "Elisabeth",
    "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/5036535143731631096",
+   "url": "https://fr.jooble.org/jdp/-3699312294158837495",
    "source": "Jooble",
-   "first_seen": "2026-11-30T16:12:15.711432+00:00"
+   "first_seen": "2026-12-04T05:35:00.485937+00:00"
   }
  ]
 }
