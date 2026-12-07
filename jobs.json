@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-06T13:56:53.979023+00:00",
+ "updated": "2026-12-07T16:17:30.563371+00:00",
  "jobs": [
+  {
+   "id": "60c6e270b74f",
+   "title": "Educateur diplômé (M/F/D) Centre d'Accueil Norbert Ensch - Maison Henri Dunant - Hellange - CDI - 35h (6936)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/6936",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-11-17T12:16:21.973288+00:00"
+  },
   {
    "id": "888e4c03106f",
    "title": "Assistant social (M/F/D) Service Migrants & Réfugiés - Mersch - CDD - 32h (7090)",
@@ -146,15 +155,6 @@
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
-   "id": "60c6e270b74f",
-   "title": "Educateur diplômé (M/F/D) Centre d'Accueil Norbert Ensch - Maison Henri Dunant - Hellange - CDI - 35h (6936)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6936",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
    "id": "1855f70c1ba3",
    "title": "Educateur diplômé (M/F/D) Maison des jeunes Bridel - CDI - 20h (6961)",
    "location": "",
@@ -218,15 +218,6 @@
    "first_seen": "2026-11-23T15:22:44.171513+00:00"
   },
   {
-   "id": "9e26db9e985b",
-   "title": "NEW Educateur diplômé (M/W/NB) - Maison Relais Buerschent Bourscheid -",
-   "location": "",
-   "url": "https://app.skeeled.com/offer/c/6b0024e39fa20a6a1f0cc5a9?show_description=true&language=fr",
-   "source": "Arcus",
-   "employer": "Arcus asbl",
-   "first_seen": "2026-11-20T13:36:52.094378+00:00"
-  },
-  {
    "id": "c5674e4519cd",
    "title": "NEW Educateur diplômé - Maison Relais Nidderaanwen (M/W/NB) Oberanven -",
    "location": "",
@@ -245,22 +236,31 @@
    "first_seen": "2026-11-17T12:41:05.623520+00:00"
   },
   {
-   "id": "1f50ff2b4ea7",
-   "title": "NEW Educateur diplômé (M/W/NB) - Maison Relais Tandel Tandel -",
+   "id": "c9e177a4d788",
+   "title": "NEW Educateur diplomé / Educateur gradué (M/W/NB) - Familljenbegleedung (Stad Lëtzebuerg) Luxembourg -",
    "location": "",
-   "url": "https://app.skeeled.com/offer/c/6aff0bd02d613713ddc2d458?show_description=true&language=fr",
+   "url": "https://app.skeeled.com/offer/c/6abf6fc0778c7668fdeb612a?show_description=true&language=fr",
    "source": "Arcus",
    "employer": "Arcus asbl",
-   "first_seen": "2026-11-27T14:21:13.773839+00:00"
+   "first_seen": "2026-12-07T16:17:30.563371+00:00"
   },
   {
-   "id": "6231d41b2bb4",
-   "title": "NEW Educateur diplômé (M/W/NB) - Wunngrupp Taipa (Jonglënster) Jonglënster -",
+   "id": "5a233a85389a",
+   "title": "NEW Educateur diplômé / Educateur gradué (M/W/NB) - Familljenhaus Esch & Déifferdeng Esch-sur-Alzette/Differdange -",
    "location": "",
-   "url": "https://app.skeeled.com/offer/c/6af466ed87e59f13b3526299?show_description=true&language=fr",
+   "url": "https://app.skeeled.com/offer/c/6b1024dd87e59f13b305d2ee?show_description=true&language=fr",
    "source": "Arcus",
    "employer": "Arcus asbl",
-   "first_seen": "2026-11-27T14:21:13.773839+00:00"
+   "first_seen": "2026-12-07T16:17:30.563371+00:00"
+  },
+  {
+   "id": "fc58e9b56ad6",
+   "title": "NEW Educateur diplômé / Educateur gradué (M/W/NB) - Maison Relais Simmer Septfontaines -",
+   "location": "",
+   "url": "https://app.skeeled.com/offer/c/6a733e0161408ca7e49446a5?show_description=true&language=fr",
+   "source": "Arcus",
+   "employer": "Arcus asbl",
+   "first_seen": "2026-12-07T16:17:30.563371+00:00"
   },
   {
    "id": "803c1972459f",
