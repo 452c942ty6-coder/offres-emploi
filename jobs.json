@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:17:30.563371+00:00",
+ "updated": "2026-12-08T15:56:34.000515+00:00",
  "jobs": [
   {
    "id": "60c6e270b74f",
@@ -146,15 +146,6 @@
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
-   "id": "01c085d6b9e5",
-   "title": "Éducateurs diplômés (M/F/D) Service TACT - Luxembourg-ville - CDD - 40h (6992)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6992",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
    "id": "1855f70c1ba3",
    "title": "Educateur diplômé (M/F/D) Maison des jeunes Bridel - CDI - 20h (6961)",
    "location": "",
@@ -209,6 +200,15 @@
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
+   "id": "30a6de816ccd",
+   "title": "NEW Coach pédagogique et opérationnel (M/F/NB) - Service Comibus (Itzig) Itzig -",
+   "location": "",
+   "url": "https://app.skeeled.com/offer/c/6b181e2f3ee2fad1236ba689?show_description=true&language=fr",
+   "source": "Arcus",
+   "employer": "Arcus asbl",
+   "first_seen": "2026-12-08T15:56:34.000515+00:00"
+  },
+  {
    "id": "63b11d2aba9d",
    "title": "NEW Conseiller pédagogique (M/W/NB) - agence dageselteren (Belair) Luxembourg -",
    "location": "",
@@ -236,6 +236,15 @@
    "first_seen": "2026-11-17T12:41:05.623520+00:00"
   },
   {
+   "id": "06bf937d448c",
+   "title": "NEW Educateur diplômé (M/W/NB) - Maison Relais Mamer Mamer -",
+   "location": "",
+   "url": "https://app.skeeled.com/offer/c/6b180a01c3ff909649c372df?show_description=true&language=fr",
+   "source": "Arcus",
+   "employer": "Arcus asbl",
+   "first_seen": "2026-12-08T15:56:34.000515+00:00"
+  },
+  {
    "id": "c9e177a4d788",
    "title": "NEW Educateur diplomé / Educateur gradué (M/W/NB) - Familljenbegleedung (Stad Lëtzebuerg) Luxembourg -",
    "location": "",
@@ -249,15 +258,6 @@
    "title": "NEW Educateur diplômé / Educateur gradué (M/W/NB) - Familljenhaus Esch & Déifferdeng Esch-sur-Alzette/Differdange -",
    "location": "",
    "url": "https://app.skeeled.com/offer/c/6b1024dd87e59f13b305d2ee?show_description=true&language=fr",
-   "source": "Arcus",
-   "employer": "Arcus asbl",
-   "first_seen": "2026-12-07T16:17:30.563371+00:00"
-  },
-  {
-   "id": "fc58e9b56ad6",
-   "title": "NEW Educateur diplômé / Educateur gradué (M/W/NB) - Maison Relais Simmer Septfontaines -",
-   "location": "",
-   "url": "https://app.skeeled.com/offer/c/6a733e0161408ca7e49446a5?show_description=true&language=fr",
    "source": "Arcus",
    "employer": "Arcus asbl",
    "first_seen": "2026-12-07T16:17:30.563371+00:00"
