@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-08T15:56:34.000515+00:00",
+ "updated": "2026-12-09T18:26:46.094387+00:00",
  "jobs": [
+  {
+   "id": "a18b00187328",
+   "title": "Éducateur diplômé (M/F/D) – Crèche- Heffingen - CDD - 30h (6968)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/6968",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-09T18:26:46.094387+00:00"
+  },
+  {
+   "id": "52b43a488167",
+   "title": "Educateur gradué (M/F/D) Service d'accompagnement et de transition référence (SAT) - CDI - 30h (7059)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/7059",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-09T18:26:46.094387+00:00"
+  },
   {
    "id": "60c6e270b74f",
    "title": "Educateur diplômé (M/F/D) Centre d'Accueil Norbert Ensch - Maison Henri Dunant - Hellange - CDI - 35h (6936)",
@@ -119,15 +137,6 @@
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
-   "id": "4b91a47a0b10",
-   "title": "Educateur diplômé (M/F/D) Crèche Bierdener Butzen à Burden - CDI - 35h (6976)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6976",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
    "id": "b212127b6b82",
    "title": "Éducateur gradué (M/F/D) Centre National pour Victimes de Violences - Luxembourg - CDD - 20h (6989)",
    "location": "",
@@ -168,15 +177,6 @@
    "title": "Educateur diplômé (M/F/D) Maison Relais - Strassen Blummewiss - CDI - 30h (6898)",
    "location": "",
    "url": "https://portail.croix-rouge.lu/carrieres/offres/6898",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
-   "id": "8012256b5ef0",
-   "title": "Educateur diplômé (M/F/D) Maison Relais - Strassen Blummewiss - CDI - 30h (6873)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6873",
    "source": "Croix-Rouge",
    "employer": "Croix-Rouge luxembourgeoise",
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
@@ -353,13 +353,13 @@
    "first_seen": "2026-12-01T23:10:25.247439+00:00"
   },
   {
-   "id": "d773c180909b",
+   "id": "2ca5d4e11053",
    "title": "Educateur (m/f/d) - Erzieher (m/w/d) - Luxembourg",
    "employer": "Elisabeth",
    "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/3991094775277757528",
+   "url": "https://fr.jooble.org/jdp/-3699312294158837495",
    "source": "Jooble",
-   "first_seen": "2026-11-24T17:55:30.705235+00:00"
+   "first_seen": "2026-12-06T13:56:53.979023+00:00"
   },
   {
    "id": "27a13bd75d54",
@@ -378,6 +378,24 @@
    "url": "https://fr.jooble.org/jdp/-1514882888003358035",
    "source": "Jooble",
    "first_seen": "2026-11-28T13:36:48.792358+00:00"
+  },
+  {
+   "id": "b2d1d6ddb54c",
+   "title": "Educateur de Jeunes Enfants H/F",
+   "employer": "LES PETITS CHAPERONS ROUGES",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/7580342071519469209",
+   "source": "Jooble",
+   "first_seen": "2026-12-09T18:26:46.094387+00:00"
+  },
+  {
+   "id": "43ed1253a00e",
+   "title": "Educateur de Jeunes Enfants H/F",
+   "employer": "LES PETITS CHAPERONS ROUGES",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/-3396733561725013752",
+   "source": "Jooble",
+   "first_seen": "2026-12-09T18:26:46.094387+00:00"
   },
   {
    "id": "30646ca62f31",
@@ -432,15 +450,6 @@
    "url": "https://fr.jooble.org/jdp/-5845035716136113291",
    "source": "Jooble",
    "first_seen": "2026-12-03T04:19:38.741988+00:00"
-  },
-  {
-   "id": "2ca5d4e11053",
-   "title": "Educateur (m/f/d) - Erzieher (m/w/d) - Luxembourg",
-   "employer": "Elisabeth",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-3699312294158837495",
-   "source": "Jooble",
-   "first_seen": "2026-12-06T13:56:53.979023+00:00"
   }
  ]
 }
