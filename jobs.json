@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-09T18:26:46.094387+00:00",
+ "updated": "2026-12-10T20:13:40.265852+00:00",
  "jobs": [
+  {
+   "id": "ee18ac65d020",
+   "title": "Educateur diplômé (M/F/D) Maison des jeunes Junglinster - CDI - 30h (7104)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/7104",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-10T20:13:40.265852+00:00"
+  },
+  {
+   "id": "6483bf62ebf7",
+   "title": "Educateur diplômé (M/F/D) Maison des jeunes Strassen - CDI - 30h (7110)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/7110",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-10T20:13:40.265852+00:00"
+  },
   {
    "id": "a18b00187328",
    "title": "Éducateur diplômé (M/F/D) – Crèche- Heffingen - CDD - 30h (6968)",
@@ -12,21 +30,12 @@
   },
   {
    "id": "52b43a488167",
-   "title": "Educateur gradué (M/F/D) Service d'accompagnement et de transition référence (SAT) - CDI - 30h (7059)",
+   "title": "Educateur gradué (M/F/D) Service d'accompagnement et de transition (SAT) - CDI - 30h (7059)",
    "location": "",
    "url": "https://portail.croix-rouge.lu/carrieres/offres/7059",
    "source": "Croix-Rouge",
    "employer": "Croix-Rouge luxembourgeoise",
    "first_seen": "2026-12-09T18:26:46.094387+00:00"
-  },
-  {
-   "id": "60c6e270b74f",
-   "title": "Educateur diplômé (M/F/D) Centre d'Accueil Norbert Ensch - Maison Henri Dunant - Hellange - CDI - 35h (6936)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6936",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
    "id": "888e4c03106f",
@@ -110,28 +119,10 @@
    "first_seen": "2026-11-24T15:16:44.844747+00:00"
   },
   {
-   "id": "728ba1effe9c",
-   "title": "Éducateur diplômé ou en formation (M/F/D) Centre d'Accueil Norbert Ensch - Primo-accueil MNA - Hesperange - CDD - 30h (7005)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/7005",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-18T08:46:19.695422+00:00"
-  },
-  {
    "id": "86f456b9fb41",
    "title": "Educateur diplômé  (M/F/D) – Maison Relais Ettelbruck - CDI - 30h (7023)",
    "location": "",
    "url": "https://portail.croix-rouge.lu/carrieres/offres/7023",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
-   "id": "e4b7b311d2ea",
-   "title": "Éducateur diplômé (M/F/D) Naturcrèche - Dippach - CDI - 30h (6579)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6579",
    "source": "Croix-Rouge",
    "employer": "Croix-Rouge luxembourgeoise",
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
@@ -186,15 +177,6 @@
    "title": "Graduéiert Erzéier oder Assistant social (m/w/d) Service ORIBeHo - Bartreng - CDI - 40h (6886)",
    "location": "",
    "url": "https://portail.croix-rouge.lu/carrieres/offres/6886",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
-   "id": "3af2e82758ec",
-   "title": "Educateur Diplomé (M/F/D) Naturcrèche Dippach - CDI - 35h (6741)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6741",
    "source": "Croix-Rouge",
    "employer": "Croix-Rouge luxembourgeoise",
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
@@ -378,24 +360,6 @@
    "url": "https://fr.jooble.org/jdp/-1514882888003358035",
    "source": "Jooble",
    "first_seen": "2026-11-28T13:36:48.792358+00:00"
-  },
-  {
-   "id": "b2d1d6ddb54c",
-   "title": "Educateur de Jeunes Enfants H/F",
-   "employer": "LES PETITS CHAPERONS ROUGES",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/7580342071519469209",
-   "source": "Jooble",
-   "first_seen": "2026-12-09T18:26:46.094387+00:00"
-  },
-  {
-   "id": "43ed1253a00e",
-   "title": "Educateur de Jeunes Enfants H/F",
-   "employer": "LES PETITS CHAPERONS ROUGES",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-3396733561725013752",
-   "source": "Jooble",
-   "first_seen": "2026-12-09T18:26:46.094387+00:00"
   },
   {
    "id": "30646ca62f31",
