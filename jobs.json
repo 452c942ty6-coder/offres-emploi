@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:13:40.265852+00:00",
+ "updated": "2026-12-11T21:25:31.646532+00:00",
  "jobs": [
   {
    "id": "ee18ac65d020",
@@ -290,42 +290,6 @@
    "first_seen": "2026-11-26T14:28:37.723735+00:00"
   },
   {
-   "id": "077ad306caff",
-   "title": "Educateur (m/f/d) 20-25 hrs/sem CDD",
-   "location": "Weiswampach",
-   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-20-25-hrs-sem-cdd/",
-   "source": "Elisabeth",
-   "employer": "Elisabeth",
-   "first_seen": "2026-11-17T12:41:05.623520+00:00"
-  },
-  {
-   "id": "1fcb80c29e15",
-   "title": "Educateur (m/f/d) 20-25 hrs/sem CDI",
-   "location": "Weiswampach",
-   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-20-25-hrs-sem-cdi/",
-   "source": "Elisabeth",
-   "employer": "Elisabeth",
-   "first_seen": "2026-11-17T12:41:05.623520+00:00"
-  },
-  {
-   "id": "22bc3134d2c3",
-   "title": "Educateur (m/f/d) 20 hrs/sem CDI",
-   "location": "Contern",
-   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-20-hrs-sem-cdi/",
-   "source": "Elisabeth",
-   "employer": "Elisabeth",
-   "first_seen": "2026-11-17T12:41:05.623520+00:00"
-  },
-  {
-   "id": "8f56b4247bb6",
-   "title": "Educateur gradué (m/f/d) 30 hrs/sem CDI",
-   "location": "Contern",
-   "url": "https://www.elisabeth.lu/offres-emploi/educateur-gradue-m-f-d-30-hrs-sem-cdi/",
-   "source": "Elisabeth",
-   "employer": "Elisabeth",
-   "first_seen": "2026-11-17T12:41:05.623520+00:00"
-  },
-  {
    "id": "39ef44accf20",
    "title": "HUT : une offre semble publiée, à consulter",
    "location": "",
@@ -335,13 +299,13 @@
    "first_seen": "2026-12-01T23:10:25.247439+00:00"
   },
   {
-   "id": "2ca5d4e11053",
+   "id": "d773c180909b",
    "title": "Educateur (m/f/d) - Erzieher (m/w/d) - Luxembourg",
    "employer": "Elisabeth",
    "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-3699312294158837495",
+   "url": "https://fr.jooble.org/jdp/3991094775277757528",
    "source": "Jooble",
-   "first_seen": "2026-12-06T13:56:53.979023+00:00"
+   "first_seen": "2026-12-11T21:25:31.646532+00:00"
   },
   {
    "id": "27a13bd75d54",
@@ -414,6 +378,15 @@
    "url": "https://fr.jooble.org/jdp/-5845035716136113291",
    "source": "Jooble",
    "first_seen": "2026-12-03T04:19:38.741988+00:00"
+  },
+  {
+   "id": "2ca5d4e11053",
+   "title": "Educateur (m/f/d) - Erzieher (m/w/d) - Luxembourg",
+   "employer": "Elisabeth",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/-3699312294158837495",
+   "source": "Jooble",
+   "first_seen": "2026-12-06T13:56:53.979023+00:00"
   }
  ]
 }
