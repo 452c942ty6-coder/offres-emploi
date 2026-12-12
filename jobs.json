@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:25:31.646532+00:00",
+ "updated": "2026-12-12T20:06:37.502889+00:00",
  "jobs": [
   {
    "id": "ee18ac65d020",
@@ -299,13 +299,13 @@
    "first_seen": "2026-12-01T23:10:25.247439+00:00"
   },
   {
-   "id": "d773c180909b",
+   "id": "2ca5d4e11053",
    "title": "Educateur (m/f/d) - Erzieher (m/w/d) - Luxembourg",
    "employer": "Elisabeth",
    "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/3991094775277757528",
+   "url": "https://fr.jooble.org/jdp/-3699312294158837495",
    "source": "Jooble",
-   "first_seen": "2026-12-11T21:25:31.646532+00:00"
+   "first_seen": "2026-12-06T13:56:53.979023+00:00"
   },
   {
    "id": "27a13bd75d54",
@@ -378,15 +378,6 @@
    "url": "https://fr.jooble.org/jdp/-5845035716136113291",
    "source": "Jooble",
    "first_seen": "2026-12-03T04:19:38.741988+00:00"
-  },
-  {
-   "id": "2ca5d4e11053",
-   "title": "Educateur (m/f/d) - Erzieher (m/w/d) - Luxembourg",
-   "employer": "Elisabeth",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-3699312294158837495",
-   "source": "Jooble",
-   "first_seen": "2026-12-06T13:56:53.979023+00:00"
   }
  ]
 }
