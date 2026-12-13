@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:06:37.502889+00:00",
+ "updated": "2026-12-13T19:30:36.227996+00:00",
  "jobs": [
   {
    "id": "ee18ac65d020",
@@ -299,24 +299,6 @@
    "first_seen": "2026-12-01T23:10:25.247439+00:00"
   },
   {
-   "id": "2ca5d4e11053",
-   "title": "Educateur (m/f/d) - Erzieher (m/w/d) - Luxembourg",
-   "employer": "Elisabeth",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-3699312294158837495",
-   "source": "Jooble",
-   "first_seen": "2026-12-06T13:56:53.979023+00:00"
-  },
-  {
-   "id": "27a13bd75d54",
-   "title": "Educateur gradué (m/f/x) - Luxembourg",
-   "employer": "HUT - Hëllef um Terrain",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/7866596957522298743",
-   "source": "Jooble",
-   "first_seen": "2026-12-04T05:35:00.485937+00:00"
-  },
-  {
    "id": "703234d456eb",
    "title": "Educateur - Groupe de vie (m/f/d) - Erzieher Wohnbereich (m/w/d) - Luxembourg",
    "employer": "Elisabeth",
@@ -342,42 +324,6 @@
    "url": "https://fr.jooble.org/jdp/-4997028041889020134",
    "source": "Jooble",
    "first_seen": "2026-11-24T17:55:30.705235+00:00"
-  },
-  {
-   "id": "9b2e04a9e2a9",
-   "title": "Assistant social (m/f/x) - Luxembourg",
-   "employer": "HUT - Hëllef um Terrain",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-2024059651272097319",
-   "source": "Jooble",
-   "first_seen": "2026-12-04T05:35:00.485937+00:00"
-  },
-  {
-   "id": "34bbe1c73f15",
-   "title": "Educateur gradué (m/f/d) - Sozialpädagoge (m/w/d) - Luxembourg",
-   "employer": "Elisabeth",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/9021531113977252475",
-   "source": "Jooble",
-   "first_seen": "2026-11-24T17:55:30.705235+00:00"
-  },
-  {
-   "id": "bf29de2d7c20",
-   "title": "Secrétaire pédagogique primaire (H/F) - CDI 32h - Luxembourg",
-   "employer": "VAUBAN Ecole et Lycée Français de Luxembourg ASBL",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/12984737557005349",
-   "source": "Jooble",
-   "first_seen": "2026-11-29T13:47:10.614779+00:00"
-  },
-  {
-   "id": "0605bdda2843",
-   "title": "1 Educational support assistant (m/f/d) (Dutch and English-speaking) in the secondary cycle - (min. 20 hours/week - part-time - fixed-term contract until 02.07.2027) - Luxembourg",
-   "employer": "Ecole Européenne de Luxembourg European School Kirchberg",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-5845035716136113291",
-   "source": "Jooble",
-   "first_seen": "2026-12-03T04:19:38.741988+00:00"
   }
  ]
 }
