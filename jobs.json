@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-13T19:30:36.227996+00:00",
+ "updated": "2026-12-14T21:38:27.497955+00:00",
  "jobs": [
+  {
+   "id": "4c1a507425de",
+   "title": "Educateur diplômé (M/F/D) Maison Relais Stadtbredimus - CDD - 40h (7063)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/7063",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-14T21:38:27.497955+00:00"
+  },
   {
    "id": "ee18ac65d020",
    "title": "Educateur diplômé (M/F/D) Maison des jeunes Junglinster - CDI - 30h (7104)",
@@ -128,15 +137,6 @@
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
-   "id": "b212127b6b82",
-   "title": "Éducateur gradué (M/F/D) Centre National pour Victimes de Violences - Luxembourg - CDD - 20h (6989)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6989",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
    "id": "93246bab66fa",
    "title": "Référent pédagogique inclusion / Éducateur gradué (M/F/D) Accueil intégré Kirchberg - Luxembourg - CDI - 34h (6975)",
    "location": "",
@@ -173,15 +173,6 @@
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
-   "id": "ebfffc5fe0a0",
-   "title": "Graduéiert Erzéier oder Assistant social (m/w/d) Service ORIBeHo - Bartreng - CDI - 40h (6886)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6886",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
    "id": "30a6de816ccd",
    "title": "NEW Coach pédagogique et opérationnel (M/F/NB) - Service Comibus (Itzig) Itzig -",
    "location": "",
@@ -198,6 +189,15 @@
    "source": "Arcus",
    "employer": "Arcus asbl",
    "first_seen": "2026-11-23T15:22:44.171513+00:00"
+  },
+  {
+   "id": "1b7648d42ea9",
+   "title": "NEW Educateur diplômé (M/W/NB) - Crèche Buerschent Bourscheid -",
+   "location": "",
+   "url": "https://app.skeeled.com/offer/c/6b1fbe2560038a61a66aa67d?show_description=true&language=fr",
+   "source": "Arcus",
+   "employer": "Arcus asbl",
+   "first_seen": "2026-12-14T21:38:27.497955+00:00"
   },
   {
    "id": "c5674e4519cd",
@@ -231,15 +231,6 @@
    "title": "NEW Educateur diplomé / Educateur gradué (M/W/NB) - Familljenbegleedung (Stad Lëtzebuerg) Luxembourg -",
    "location": "",
    "url": "https://app.skeeled.com/offer/c/6abf6fc0778c7668fdeb612a?show_description=true&language=fr",
-   "source": "Arcus",
-   "employer": "Arcus asbl",
-   "first_seen": "2026-12-07T16:17:30.563371+00:00"
-  },
-  {
-   "id": "5a233a85389a",
-   "title": "NEW Educateur diplômé / Educateur gradué (M/W/NB) - Familljenhaus Esch & Déifferdeng Esch-sur-Alzette/Differdange -",
-   "location": "",
-   "url": "https://app.skeeled.com/offer/c/6b1024dd87e59f13b305d2ee?show_description=true&language=fr",
    "source": "Arcus",
    "employer": "Arcus asbl",
    "first_seen": "2026-12-07T16:17:30.563371+00:00"
