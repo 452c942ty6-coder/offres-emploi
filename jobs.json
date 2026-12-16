@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-16T00:45:31.288516+00:00",
+ "updated": "2026-12-16T15:38:17.511991+00:00",
  "jobs": [
+  {
+   "id": "aefbc5ae9082",
+   "title": "Pflegehelfer/Sozial- und Familienbetreuer (m/w/d) – Logement encadré Vianden – CDI – 20 bis 30 Stunden – (6235)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/6235",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-16T15:38:17.511991+00:00"
+  },
+  {
+   "id": "26b3534fc94d",
+   "title": "Educateur diplômé (M/F/D) Maison Relais Erpeldange - CDI - 20h (7122)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/7122",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-16T15:38:17.511991+00:00"
+  },
   {
    "id": "4c1a507425de",
    "title": "Educateur diplômé (M/F/D) Maison Relais Stadtbredimus - CDD - 40h (7063)",
@@ -164,15 +182,6 @@
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
-   "id": "57cdfb07f6ea",
-   "title": "Educateur diplômé (M/F/D) Maison Relais - Strassen Blummewiss - CDI - 30h (6898)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/6898",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-11-17T12:16:21.973288+00:00"
-  },
-  {
    "id": "30a6de816ccd",
    "title": "NEW Coach pédagogique et opérationnel (M/F/NB) - Service Comibus (Itzig) Itzig -",
    "location": "",
@@ -288,24 +297,6 @@
    "url": "https://fr.jooble.org/jdp/-1514882888003358035",
    "source": "Jooble",
    "first_seen": "2026-11-28T13:36:48.792358+00:00"
-  },
-  {
-   "id": "49e18e86f1c9",
-   "title": "Educateur de Jeunes Enfants H/F",
-   "employer": "LES PETITS CHAPERONS ROUGES",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/8382114193383361755",
-   "source": "Jooble",
-   "first_seen": "2026-12-16T00:45:31.288516+00:00"
-  },
-  {
-   "id": "43ed1253a00e",
-   "title": "Educateur de Jeunes Enfants H/F",
-   "employer": "LES PETITS CHAPERONS ROUGES",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-3396733561725013752",
-   "source": "Jooble",
-   "first_seen": "2026-12-16T00:45:31.288516+00:00"
   },
   {
    "id": "30646ca62f31",
