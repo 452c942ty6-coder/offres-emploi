@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:38:27.497955+00:00",
+ "updated": "2026-12-16T00:45:31.288516+00:00",
  "jobs": [
   {
    "id": "4c1a507425de",
@@ -218,22 +218,13 @@
    "first_seen": "2026-11-17T12:41:05.623520+00:00"
   },
   {
-   "id": "06bf937d448c",
-   "title": "NEW Educateur diplômé (M/W/NB) - Maison Relais Mamer Mamer -",
+   "id": "adcf7fb6e888",
+   "title": "NEW Educateur diplômé / Educateur gradué (M/W/NB) - Centre de ressources Digiloom Bertrange -",
    "location": "",
-   "url": "https://app.skeeled.com/offer/c/6b180a01c3ff909649c372df?show_description=true&language=fr",
+   "url": "https://app.skeeled.com/offer/c/6b210c58dd95c3e684dab854?show_description=true&language=fr",
    "source": "Arcus",
    "employer": "Arcus asbl",
-   "first_seen": "2026-12-08T15:56:34.000515+00:00"
-  },
-  {
-   "id": "c9e177a4d788",
-   "title": "NEW Educateur diplomé / Educateur gradué (M/W/NB) - Familljenbegleedung (Stad Lëtzebuerg) Luxembourg -",
-   "location": "",
-   "url": "https://app.skeeled.com/offer/c/6abf6fc0778c7668fdeb612a?show_description=true&language=fr",
-   "source": "Arcus",
-   "employer": "Arcus asbl",
-   "first_seen": "2026-12-07T16:17:30.563371+00:00"
+   "first_seen": "2026-12-16T00:45:31.288516+00:00"
   },
   {
    "id": "803c1972459f",
@@ -297,6 +288,24 @@
    "url": "https://fr.jooble.org/jdp/-1514882888003358035",
    "source": "Jooble",
    "first_seen": "2026-11-28T13:36:48.792358+00:00"
+  },
+  {
+   "id": "49e18e86f1c9",
+   "title": "Educateur de Jeunes Enfants H/F",
+   "employer": "LES PETITS CHAPERONS ROUGES",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/8382114193383361755",
+   "source": "Jooble",
+   "first_seen": "2026-12-16T00:45:31.288516+00:00"
+  },
+  {
+   "id": "43ed1253a00e",
+   "title": "Educateur de Jeunes Enfants H/F",
+   "employer": "LES PETITS CHAPERONS ROUGES",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/-3396733561725013752",
+   "source": "Jooble",
+   "first_seen": "2026-12-16T00:45:31.288516+00:00"
   },
   {
    "id": "30646ca62f31",
