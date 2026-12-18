@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:15:21.659520+00:00",
+ "updated": "2026-12-18T10:48:42.382617+00:00",
  "jobs": [
   {
    "id": "af0117760d71",
@@ -9,6 +9,24 @@
    "source": "Croix-Rouge",
    "employer": "Croix-Rouge luxembourgeoise",
    "first_seen": "2026-12-17T11:15:21.659520+00:00"
+  },
+  {
+   "id": "a6cb76531e7e",
+   "title": "Éducateur diplomé (M/F/D) Accueil intégré Kirchberg - Luxembourg - CDI - 30h (7124)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/7124",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-18T10:48:42.382617+00:00"
+  },
+  {
+   "id": "7d185b9503ee",
+   "title": "Éducateur diplomé (M/F/D) Accueil intégré Buschdorf - CDD - 20h (7130)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/7130",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-18T10:48:42.382617+00:00"
   },
   {
    "id": "aefbc5ae9082",
@@ -60,15 +78,6 @@
    "title": "Éducateur diplômé (M/F/D) – Crèche- Heffingen - CDD - 30h (6968)",
    "location": "",
    "url": "https://portail.croix-rouge.lu/carrieres/offres/6968",
-   "source": "Croix-Rouge",
-   "employer": "Croix-Rouge luxembourgeoise",
-   "first_seen": "2026-12-09T18:26:46.094387+00:00"
-  },
-  {
-   "id": "52b43a488167",
-   "title": "Educateur gradué (M/F/D) Service d'accompagnement et de transition (SAT) - CDI - 30h (7059)",
-   "location": "",
-   "url": "https://portail.croix-rouge.lu/carrieres/offres/7059",
    "source": "Croix-Rouge",
    "employer": "Croix-Rouge luxembourgeoise",
    "first_seen": "2026-12-09T18:26:46.094387+00:00"
