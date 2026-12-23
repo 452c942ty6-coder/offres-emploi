@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:06:07.020644+00:00",
+ "updated": "2026-12-23T11:50:02.613322+00:00",
  "jobs": [
   {
    "id": "a5d798ff4a42",
@@ -200,8 +200,17 @@
    "first_seen": "2026-11-17T12:16:21.973288+00:00"
   },
   {
+   "id": "4b6b6241c4c2",
+   "title": "NEW Agent socio-pédagogique (DAP)/ Educateur diplômé (M/W/NB) - Maison Relais Dikrech Temps partiel Diekirch - Luxembourg",
+   "location": "",
+   "url": "https://app.skeeled.com/offer/c/6b2a6fd63c299b4ff8564680?show_description=true&language=fr",
+   "source": "Arcus",
+   "employer": "Arcus asbl",
+   "first_seen": "2026-12-23T11:50:02.613322+00:00"
+  },
+  {
    "id": "587284ae676e",
-   "title": "NEW Aide socio-éducatif / Aide socio-familial / Agent socio-pédagogique (M/W/NB) - Maison Relais Nidderaanwen Temps partiel Oberanven - Luxembourg",
+   "title": "NEW Aide socio-éducatif / Aide socio-familial / Agent socio-pédagogique (M/W/NB) - Maison Relais Nidderaanwen Oberanven -",
    "location": "",
    "url": "https://app.skeeled.com/offer/c/6b2527df965d003e653cabdf?show_description=true&language=fr",
    "source": "Arcus",
@@ -240,15 +249,6 @@
    "title": "NEW Educateur diplômé - Maison Relais Nidderaanwen (M/W/NB) Oberanven -",
    "location": "",
    "url": "https://app.skeeled.com/offer/c/6abf79f5aae215c45c17c403?show_description=true&language=fr",
-   "source": "Arcus",
-   "employer": "Arcus asbl",
-   "first_seen": "2026-11-17T12:41:05.623520+00:00"
-  },
-  {
-   "id": "9166294a4298",
-   "title": "NEW Educateur diplômé (M/W/NB) - Crèche internationale de Belair Luxembourg -",
-   "location": "",
-   "url": "https://app.skeeled.com/offer/c/6ab68097da96fb3dfa680d32?show_description=true&language=fr",
    "source": "Arcus",
    "employer": "Arcus asbl",
    "first_seen": "2026-11-17T12:41:05.623520+00:00"
@@ -342,6 +342,24 @@
    "url": "https://fr.jooble.org/jdp/-4997028041889020134",
    "source": "Jooble",
    "first_seen": "2026-11-24T17:55:30.705235+00:00"
+  },
+  {
+   "id": "49e18e86f1c9",
+   "title": "Educateur de Jeunes Enfants H/F",
+   "employer": "LES PETITS CHAPERONS ROUGES",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/8382114193383361755",
+   "source": "Jooble",
+   "first_seen": "2026-12-23T11:50:02.613322+00:00"
+  },
+  {
+   "id": "43ed1253a00e",
+   "title": "Educateur de Jeunes Enfants H/F",
+   "employer": "LES PETITS CHAPERONS ROUGES",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/-3396733561725013752",
+   "source": "Jooble",
+   "first_seen": "2026-12-23T11:50:02.613322+00:00"
   }
  ]
 }
