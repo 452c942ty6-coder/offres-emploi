@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-23T11:50:02.613322+00:00",
+ "updated": "2026-12-24T11:56:47.357583+00:00",
  "jobs": [
+  {
+   "id": "497b7b4c51a5",
+   "title": "Éducateur diplômé (M/F/D) Crèche Zwergenhaus Lorentzweiler - CDD - 35h (7123)",
+   "location": "",
+   "url": "https://portail.croix-rouge.lu/carrieres/offres/7123",
+   "source": "Croix-Rouge",
+   "employer": "Croix-Rouge luxembourgeoise",
+   "first_seen": "2026-12-24T11:56:47.357583+00:00"
+  },
   {
    "id": "a5d798ff4a42",
    "title": "Educateur diplômé (M/F/D) Maison Relais - Leudelange - CDI - 30h (7136)",
@@ -227,15 +236,6 @@
    "first_seen": "2026-12-08T15:56:34.000515+00:00"
   },
   {
-   "id": "63b11d2aba9d",
-   "title": "NEW Conseiller pédagogique (M/W/NB) - agence dageselteren (Belair) Luxembourg -",
-   "location": "",
-   "url": "https://app.skeeled.com/offer/c/6b04121c87e59f13b3aee2ab?show_description=true&language=fr",
-   "source": "Arcus",
-   "employer": "Arcus asbl",
-   "first_seen": "2026-11-23T15:22:44.171513+00:00"
-  },
-  {
    "id": "1b7648d42ea9",
    "title": "NEW Educateur diplômé (M/W/NB) - Crèche Buerschent Bourscheid -",
    "location": "",
@@ -245,13 +245,40 @@
    "first_seen": "2026-12-14T21:38:27.497955+00:00"
   },
   {
-   "id": "c5674e4519cd",
-   "title": "NEW Educateur diplômé - Maison Relais Nidderaanwen (M/W/NB) Oberanven -",
+   "id": "adcf7fb6e888",
+   "title": "NEW Educateur diplômé / Educateur gradué (M/W/NB) - Centre de ressources Digiloom Bertrange -",
    "location": "",
-   "url": "https://app.skeeled.com/offer/c/6abf79f5aae215c45c17c403?show_description=true&language=fr",
+   "url": "https://app.skeeled.com/offer/c/6b210c58dd95c3e684dab854?show_description=true&language=fr",
    "source": "Arcus",
    "employer": "Arcus asbl",
-   "first_seen": "2026-11-17T12:41:05.623520+00:00"
+   "first_seen": "2026-12-24T11:56:47.357583+00:00"
+  },
+  {
+   "id": "077ad306caff",
+   "title": "Educateur (m/f/d) 20-25 hrs/sem CDD",
+   "location": "Bissen",
+   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-20-25-hrs-sem-cdd/",
+   "source": "Elisabeth",
+   "employer": "Elisabeth",
+   "first_seen": "2026-12-24T11:56:47.357583+00:00"
+  },
+  {
+   "id": "22bc3134d2c3",
+   "title": "Educateur (m/f/d) 20 hrs/sem CDI",
+   "location": "Cruchten",
+   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-20-hrs-sem-cdi/",
+   "source": "Elisabeth",
+   "employer": "Elisabeth",
+   "first_seen": "2026-12-24T11:56:47.357583+00:00"
+  },
+  {
+   "id": "f26db7415586",
+   "title": "Educateur (m/f/d) 30 hrs/sem CDI",
+   "location": "Reuler",
+   "url": "https://www.elisabeth.lu/offres-emploi/educateur-m-f-d-30-hrs-sem-cdi/",
+   "source": "Elisabeth",
+   "employer": "Elisabeth",
+   "first_seen": "2026-12-24T11:56:47.357583+00:00"
   },
   {
    "id": "cd9249746f96",
