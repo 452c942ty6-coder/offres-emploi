@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:56:47.357583+00:00",
+ "updated": "2026-12-25T11:48:04.386893+00:00",
  "jobs": [
   {
    "id": "497b7b4c51a5",
@@ -326,15 +326,6 @@
    "first_seen": "2026-12-04T05:35:00.485937+00:00"
   },
   {
-   "id": "4816f7552582",
-   "title": "Educateur – Groupe de vie (m/f/d) 20-32 hrs/sem CDI",
-   "location": "Mondorf-Les-Bains",
-   "url": "https://www.elisabeth.lu/offres-emploi/educateur-groupe-de-vie-m-f-d-20-32-hrs-sem-cdi/",
-   "source": "Elisabeth",
-   "employer": "Elisabeth",
-   "first_seen": "2026-11-26T14:28:37.723735+00:00"
-  },
-  {
    "id": "39ef44accf20",
    "title": "HUT : une offre semble publiée, à consulter",
    "location": "",
@@ -342,33 +333,6 @@
    "source": "HUT",
    "employer": "HUT",
    "first_seen": "2026-12-01T23:10:25.247439+00:00"
-  },
-  {
-   "id": "703234d456eb",
-   "title": "Educateur - Groupe de vie (m/f/d) - Erzieher Wohnbereich (m/w/d) - Luxembourg",
-   "employer": "Elisabeth",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-1514882888003358035",
-   "source": "Jooble",
-   "first_seen": "2026-11-28T13:36:48.792358+00:00"
-  },
-  {
-   "id": "30646ca62f31",
-   "title": "Educateur diplômé - Diploméiert Erzéier (CCT-SAS) (m/f/x) - Luxembourg",
-   "employer": "Fondation Autisme Luxembourg",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/6488397281577844745",
-   "source": "Jooble",
-   "first_seen": "2026-11-24T17:55:30.705235+00:00"
-  },
-  {
-   "id": "4ebb06bd772a",
-   "title": "Educatrice(teur) - Beggen (Disponibilité immédiate) - Luxembourg",
-   "employer": "Rockids",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-4997028041889020134",
-   "source": "Jooble",
-   "first_seen": "2026-11-24T17:55:30.705235+00:00"
   },
   {
    "id": "49e18e86f1c9",
@@ -380,13 +344,13 @@
    "first_seen": "2026-12-23T11:50:02.613322+00:00"
   },
   {
-   "id": "43ed1253a00e",
+   "id": "2dd0404e1c92",
    "title": "Educateur de Jeunes Enfants H/F",
    "employer": "LES PETITS CHAPERONS ROUGES",
    "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/-3396733561725013752",
+   "url": "https://fr.jooble.org/jdp/8288220435145289989",
    "source": "Jooble",
-   "first_seen": "2026-12-23T11:50:02.613322+00:00"
+   "first_seen": "2026-12-25T11:48:04.386893+00:00"
   }
  ]
 }
