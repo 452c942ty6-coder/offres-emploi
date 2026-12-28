@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:26:51.691028+00:00",
+ "updated": "2026-12-28T13:42:04.637968+00:00",
  "jobs": [
   {
    "id": "497b7b4c51a5",
@@ -335,6 +335,15 @@
    "first_seen": "2026-12-01T23:10:25.247439+00:00"
   },
   {
+   "id": "a2aaa1337302",
+   "title": "Educateur de Jeunes Enfants H/F",
+   "employer": "LES PETITS CHAPERONS ROUGES",
+   "location": "Luxembourg",
+   "url": "https://fr.jooble.org/jdp/-8310644767459178237",
+   "source": "Jooble",
+   "first_seen": "2026-12-28T13:42:04.637968+00:00"
+  },
+  {
    "id": "49e18e86f1c9",
    "title": "Educateur de Jeunes Enfants H/F",
    "employer": "LES PETITS CHAPERONS ROUGES",
@@ -342,15 +351,6 @@
    "url": "https://fr.jooble.org/jdp/8382114193383361755",
    "source": "Jooble",
    "first_seen": "2026-12-23T11:50:02.613322+00:00"
-  },
-  {
-   "id": "2dd0404e1c92",
-   "title": "Educateur de Jeunes Enfants H/F",
-   "employer": "LES PETITS CHAPERONS ROUGES",
-   "location": "Luxembourg",
-   "url": "https://fr.jooble.org/jdp/8288220435145289989",
-   "source": "Jooble",
-   "first_seen": "2026-12-25T11:48:04.386893+00:00"
   }
  ]
 }
