@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:17:13.129569+00:00",
+ "updated": "2026-12-31T12:43:16.863418+00:00",
  "jobs": [
   {
    "id": "497b7b4c51a5",
@@ -227,6 +227,15 @@
    "first_seen": "2026-12-19T10:19:17.666028+00:00"
   },
   {
+   "id": "8bf4b1d916c1",
+   "title": "NEW Coach pédagogique (M/W/NB) – Aide Familiale/ Comibus (Izeg) Itzig -",
+   "location": "",
+   "url": "https://app.skeeled.com/offer/c/6b34ffb1ed82f7e4e3467ef0?show_description=true&language=fr",
+   "source": "Arcus",
+   "employer": "Arcus asbl",
+   "first_seen": "2026-12-31T12:43:16.863418+00:00"
+  },
+  {
    "id": "30a6de816ccd",
    "title": "NEW Coach pédagogique et opérationnel (M/F/NB) - Service Comibus (Itzig) Itzig -",
    "location": "",
@@ -252,6 +261,15 @@
    "source": "Arcus",
    "employer": "Arcus asbl",
    "first_seen": "2026-12-24T11:56:47.357583+00:00"
+  },
+  {
+   "id": "03ad04c557d6",
+   "title": "Educateur – Groupe de vie pour personnes présentant des comportements difficiles (m/f/d) 20-40 hrs/sem CDI/CDD",
+   "location": "Betzdorf",
+   "url": "https://www.elisabeth.lu/offres-emploi/educateur-groupe-de-vie-pour-personnes-presentant-des-comportements-difficiles-m-f-d-20-40-hrs-sem-cdi-cdd/",
+   "source": "Elisabeth",
+   "employer": "Elisabeth",
+   "first_seen": "2026-12-31T12:43:16.863418+00:00"
   },
   {
    "id": "077ad306caff",
